@@ -1,0 +1,61 @@
+{
+ "schema": 2,
+ "machine": "m_9b06f8f08cf4",
+ "month": "2026-12",
+ "cols": [
+  "date",
+  "provider",
+  "source",
+  "model",
+  "acct",
+  "q",
+  "in",
+  "cacheW",
+  "cacheW1h",
+  "cacheR",
+  "out",
+  "reasoning",
+  "events",
+  "prompts",
+  "promptsNoUsage",
+  "modelPrompts"
+ ],
+ "rows": [
+  [
+   "2026-12-01",
+   "anthropic",
+   "claude-code",
+   "claude-opus-5-5",
+   "a_a014bb194c6968fa",
+   "",
+   10,
+   344981,
+   344981,
+   1532619,
+   3540,
+   939,
+   5,
+   0,
+   0,
+   1
+  ],
+  [
+   "2026-12-01",
+   "anthropic",
+   "claude-code",
+   "",
+   "a_a014bb194c6968fa",
+   "",
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ ]
+}
