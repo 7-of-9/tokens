@@ -1,0 +1,43 @@
+{
+ "schema": 2,
+ "machine": "m_5b0846dc0e41",
+ "month": "2026-12",
+ "cols": [
+  "date",
+  "provider",
+  "source",
+  "model",
+  "acct",
+  "q",
+  "in",
+  "cacheW",
+  "cacheW1h",
+  "cacheR",
+  "out",
+  "reasoning",
+  "events",
+  "prompts",
+  "promptsNoUsage",
+  "modelPrompts"
+ ],
+ "rows": [
+  [
+   "2026-12-01",
+   "anthropic",
+   "claude-code",
+   "claude-fable-5-2",
+   "a_9a01ab12c98b0bf0",
+   "",
+   10,
+   1894,
+   1894,
+   2579724,
+   740,
+   0,
+   4,
+   0,
+   0,
+   0
+  ]
+ ]
+}
