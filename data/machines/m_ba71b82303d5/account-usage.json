@@ -1793,6 +1793,14 @@
    "date": "2026-12-03",
    "totalTokens": 392463,
    "observedAt": "2026-12-04T21:31:02Z"
+  },
+  {
+   "provider": "openai",
+   "source": "codex",
+   "acct": "a_2107843ac813fa4b",
+   "date": "2026-12-04",
+   "totalTokens": 616019,
+   "observedAt": "2026-12-05T04:33:10Z"
   }
  ],
  "ledgerCols": [
