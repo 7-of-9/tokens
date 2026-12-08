@@ -1,0 +1,61 @@
+{
+ "schema": 2,
+ "machine": "m_ea49022f26ca",
+ "month": "2026-12",
+ "cols": [
+  "date",
+  "provider",
+  "source",
+  "model",
+  "acct",
+  "q",
+  "in",
+  "cacheW",
+  "cacheW1h",
+  "cacheR",
+  "out",
+  "reasoning",
+  "events",
+  "prompts",
+  "promptsNoUsage",
+  "modelPrompts"
+ ],
+ "rows": [
+  [
+   "2026-12-08",
+   "google",
+   "antigravity",
+   "gemini-4-neon-high",
+   "a_5cf8a0adedc0eeb3",
+   "",
+   372364,
+   0,
+   0,
+   13849801,
+   72740,
+   0,
+   60,
+   0,
+   0,
+   3
+  ],
+  [
+   "2026-12-08",
+   "google",
+   "antigravity",
+   "",
+   "a_5cf8a0adedc0eeb3",
+   "",
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   1,
+   1
+  ]
+ ]
+}
