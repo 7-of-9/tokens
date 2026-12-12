@@ -1825,6 +1825,30 @@
    "date": "2026-12-07",
    "totalTokens": 750823,
    "observedAt": "2026-12-08T23:49:29Z"
+  },
+  {
+   "provider": "openai",
+   "source": "codex",
+   "acct": "a_2107843ac813fa4b",
+   "date": "2026-12-09",
+   "totalTokens": 104096,
+   "observedAt": "2026-12-12T02:21:12Z"
+  },
+  {
+   "provider": "openai",
+   "source": "codex",
+   "acct": "a_2107843ac813fa4b",
+   "date": "2026-12-10",
+   "totalTokens": 868690,
+   "observedAt": "2026-12-12T02:21:12Z"
+  },
+  {
+   "provider": "openai",
+   "source": "codex",
+   "acct": "a_2107843ac813fa4b",
+   "date": "2026-12-11",
+   "totalTokens": 783326,
+   "observedAt": "2026-12-12T02:21:12Z"
   }
  ],
  "ledgerCols": [
