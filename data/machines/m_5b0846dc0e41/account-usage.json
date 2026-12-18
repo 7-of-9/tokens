@@ -529,6 +529,14 @@
    "date": "2026-12-16",
    "totalTokens": 1924186,
    "observedAt": "2026-12-16T21:01:12Z"
+  },
+  {
+   "provider": "openai",
+   "source": "codex",
+   "acct": "a_828a54da9c93b430",
+   "date": "2026-12-17",
+   "totalTokens": 10558303,
+   "observedAt": "2026-12-17T23:50:04Z"
   }
  ],
  "ledgerCols": [
