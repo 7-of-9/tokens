@@ -97,12 +97,13 @@
     "usage-2026-09.json",
     "usage-2026-10.json",
     "usage-2026-11.json",
-    "usage-2026-12.json"
+    "usage-2026-12.json",
+    "usage-2027-01.json"
    ],
    "blobs": {
     "account-usage.json": "c7c014b63483e817cfedcbba264a03f20d31b164",
-    "meta.json": "fa0ac9f9cf1cbaab02465db43ff800d50e806fd3",
-    "owner.json": "ff06381e39d4dfc0932977240c334b8aa75ff794",
+    "meta.json": "1fbeb335d2a217d81e72e99dc9512a2a0ef43391",
+    "owner.json": "8087487f5a6d6c2969c4ece4b473f206e53ebb09",
     "usage-2025-05.json": "6abe24feb0861f1637e965afa959a6d131bc8208",
     "usage-2025-06.json": "bf8e2b2f4d3250541db5826c6448d1a94bf53bee",
     "usage-2025-07.json": "593dec57fe9fb75b1c079be5a2de3c9006ddb2f0",
@@ -116,7 +117,8 @@
     "usage-2026-09.json": "e69fa4bf972f00cd386794dd5be1b011ce2abf36",
     "usage-2026-10.json": "881494853a7520f5f742cb0c1fb5f1cb09f38a9e",
     "usage-2026-11.json": "54bd75e194f4d9978eebd15172cec1dd7eacc122",
-    "usage-2026-12.json": "e00d63b8b34e975a6510cae9debb89c04555eac3"
+    "usage-2026-12.json": "e00d63b8b34e975a6510cae9debb89c04555eac3",
+    "usage-2027-01.json": "e81eba46c59c91cb309bb5adc541e6cc28961b69"
    }
   },
   {

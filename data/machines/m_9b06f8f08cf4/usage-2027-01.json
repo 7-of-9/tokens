@@ -1,0 +1,43 @@
+{
+ "schema": 2,
+ "machine": "m_9b06f8f08cf4",
+ "month": "2027-01",
+ "cols": [
+  "date",
+  "provider",
+  "source",
+  "model",
+  "acct",
+  "q",
+  "in",
+  "cacheW",
+  "cacheW1h",
+  "cacheR",
+  "out",
+  "reasoning",
+  "events",
+  "prompts",
+  "promptsNoUsage",
+  "modelPrompts"
+ ],
+ "rows": [
+  [
+   "2027-01-01",
+   "anthropic",
+   "claude-code",
+   "claude-opus-5-5",
+   "a_1ff721c8a5099060",
+   "",
+   4,
+   140558,
+   140558,
+   180211,
+   448,
+   0,
+   2,
+   0,
+   0,
+   0
+  ]
+ ]
+}
